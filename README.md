@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Rexz01/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/Rexz01/LeetCode/tree/master/0486-predict-the-winner) |
 | [0672-bulb-switcher-ii](https://github.com/Rexz01/LeetCode/tree/master/0672-bulb-switcher-ii) |
+| [3894-traffic-signal-color](https://github.com/Rexz01/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Rexz01/LeetCode/tree/main/0392-is-subsequence/) | Easy |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Rexz01/LeetCode/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rexz01/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/Rexz01/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
@@ -188,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/Rexz01/LeetCode/tree/master/0682-baseball-game) |
+| [3894-traffic-signal-color](https://github.com/Rexz01/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
