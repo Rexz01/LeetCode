@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Rexz01/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0682-baseball-game](https://github.com/Rexz01/LeetCode/tree/master/0682-baseball-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/Rexz01/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Rexz01/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3903-smallest-stable-index-i](https://github.com/Rexz01/LeetCode/tree/master/3903-smallest-stable-index-i) |
 | [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/Rexz01/LeetCode/tree/master/4031-find-all-numbers-disappeared-in-an-array-ii) |
 ## Math
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/Rexz01/LeetCode/tree/master/0383-ransom-note) |
 | [0392-is-subsequence](https://github.com/Rexz01/LeetCode/tree/main/0392-is-subsequence/) | Easy |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Rexz01/LeetCode/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Rexz01/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rexz01/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/Rexz01/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Trie
@@ -124,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Rexz01/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Rexz01/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Rexz01/LeetCode/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Rexz01/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rexz01/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sliding Window
 |  |
@@ -142,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Rexz01/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/Rexz01/LeetCode/tree/master/0383-ransom-note) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Rexz01/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rexz01/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Sorting
 |  |
