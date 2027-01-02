@@ -1,18 +1,9 @@
 class Solution:
     def kthDistinct(self, arr: list[str], k: int) -> str:
         count = 0
-        map = {}
-        for item in arr:
-            if item in map:
-                map[item] = False 
-            else:
-                map[item] = True  
-
-        
-        for item in arr:
-            if map[item]: 
+        for s in arr:
+            if arr.count(s) == 1:
                 count += 1
                 if count == k:
-                    return item
-
+                    return s
         return ""
